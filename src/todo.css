@@ -1,0 +1,114 @@
+
+.tasksection {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  margin-top: 30px;
+  width: 100%;
+  
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.pending,
+.completed {
+  flex: 1;
+  max-width: 320px;
+  min-width: 220px;
+  border-radius: 15px;
+  min-height: 250px;
+  padding: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+
+.pending {
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  border: 2px solid #74ebd5;
+}
+
+
+.completed {
+  background: linear-gradient(135deg, #d1c4e9, #b39ddb);
+  border: 2px solid #b39ddb;
+}
+
+
+.pending h3,
+.completed h3 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+
+.ulpen,
+.ulcmp {
+  list-style-type: none;
+  padding: 10px;
+  margin: 0;
+}
+
+
+.lipen,
+.licmp {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.4);
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 18px;
+  transition: background 0.3s;
+}
+
+.lipen:hover,
+.licmp:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+
+.btnpen,
+.btncmp {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btnpen:hover,
+.btncmp:hover {
+  background: #5548c8;
+}
+
+
+.container p {
+  font-size: 22px;
+  color: #333;
+}
+
+@media (max-width: 600px) {
+  .tasksection {
+    flex-direction: column;
+    align-items: center;
+    
+  }
+  .pending,
+  .completed {
+    width: 90%;
+    max-width: none;
+  }
+
+  
+}

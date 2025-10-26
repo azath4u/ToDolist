@@ -1,0 +1,66 @@
+
+.homepage {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  text-align: center;
+}
+
+
+.homepage nav {
+  margin-top: 40px;
+  display: flex;
+  gap: 25px;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 15px 25px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+.homepage nav a {
+  text-decoration: none;
+  color: #ffffff;
+  background: #6c63ff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.homepage nav a:hover {
+  background: #5548c8;
+  transform: translateY(-2px);
+}
+
+
+.homepage h2 {
+  font-size: 2rem;
+  margin-top: 80px;
+  color: #222;
+}
+
+.homepage p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-top: 10px;
+}
+
+
+
+@media (max-width: 600px) {
+  .homepage nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .homepage h2 {
+    font-size: 1.5rem;
+  }
+}
