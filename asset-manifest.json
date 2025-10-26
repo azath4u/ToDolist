@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ToDolist/static/css/main.6bd3cebb.css",
+    "main.js": "/ToDolist/static/js/main.c80b0092.js",
+    "index.html": "/ToDolist/index.html",
+    "main.6bd3cebb.css.map": "/ToDolist/static/css/main.6bd3cebb.css.map",
+    "main.c80b0092.js.map": "/ToDolist/static/js/main.c80b0092.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6bd3cebb.css",
+    "static/js/main.c80b0092.js"
+  ]
+}
